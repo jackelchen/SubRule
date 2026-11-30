@@ -16,3 +16,8 @@ DOMAIN-SUFFIX,一元中转.xyz,♻️ 自动选择
 DOMAIN-SUFFIX,uniss.me,♻️ 自动选择
 DOMAIN-KEYWORD,leiting,♻️ 自动选择
 DOMAIN-SUFFIX,koyso.com,♻️ 自动选择
+
+# SideStore 签名/Apple 开发者服务
+DOMAIN-SUFFIX,gsa.apple.com,♻️ 自动选择
+DOMAIN-SUFFIX,developer.apple.com,♻️ 自动选择
+DOMAIN-SUFFIX,anisette-server.com,♻️ 自动选择
