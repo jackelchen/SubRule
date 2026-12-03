@@ -5021,7 +5021,6 @@ HOST-SUFFIX,mihk.hk,自动选择
 HOST-SUFFIX,mihr.com,自动选择
 HOST-SUFFIX,mihua.org,自动选择
 HOST-SUFFIX,mij.rip,自动选择
-HOST-SUFFIX,mikanani.me,自动选择
 HOST-SUFFIX,mikesoltys.com,自动选择
 HOST-SUFFIX,mikocon.com,自动选择
 HOST-SUFFIX,milph.net,自动选择
@@ -8045,6 +8044,7 @@ HOST-SUFFIX,picjs.xyz,自动选择
 
 # ===== 0anime.list =====
 # 我超二
+HOST-SUFFIX,mikanani.me,冻鳗
 HOST-SUFFIX,dogemanga.com,冻鳗
 HOST-SUFFIX,copymanga.site,冻鳗
 HOST-SUFFIX,dmhy.org,冻鳗
