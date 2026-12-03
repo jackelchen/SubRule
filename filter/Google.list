@@ -12,7 +12,7 @@ DOMAIN-SUFFIX,abc.xyz,Google
 DOMAIN-SUFFIX,adgoogle.net,Google
 DOMAIN-SUFFIX,admeld.com,Google
 DOMAIN-SUFFIX,admob-cn.com,Google
-DOMAIN-SUFFIX,admob.com,Google
+DOMAIN-SUFFIX,admob.com,🛑 全球拦截
 DOMAIN-SUFFIX,adsense.com,Google
 DOMAIN-SUFFIX,adsensecustomsearchads.com,Google
 DOMAIN-SUFFIX,adsenseformobileapps.com,Google
@@ -195,9 +195,9 @@ DOMAIN-SUFFIX,dialogflow.com,Google
 DOMAIN-SUFFIX,digisfera.com,Google
 DOMAIN-SUFFIX,digitalassetlinks.org,Google
 DOMAIN-SUFFIX,digitalattackmap.com,Google
-DOMAIN-SUFFIX,doubleclick-cn.net,Google
-DOMAIN-SUFFIX,doubleclick.com,Google
-DOMAIN-SUFFIX,doubleclick.net,Google
+DOMAIN-SUFFIX,doubleclick-cn.net,🛑 全球拦截
+DOMAIN-SUFFIX,doubleclick.com,🛑 全球拦截
+DOMAIN-SUFFIX,doubleclick.net,🛑 全球拦截
 DOMAIN-SUFFIX,episodic.com,Google
 DOMAIN-SUFFIX,fastlane.ci,Google
 DOMAIN-SUFFIX,fastlane.tools,Google
@@ -250,7 +250,7 @@ DOMAIN-SUFFIX,googel.com,Google
 DOMAIN-SUFFIX,googil.com,Google
 DOMAIN-SUFFIX,googl.com,Google
 DOMAIN-SUFFIX,google-analytics-cn.com,Google
-DOMAIN-SUFFIX,google-analytics.com,Google
+DOMAIN-SUFFIX,google-analytics.com,🛑 全球拦截
 DOMAIN-SUFFIX,google-syndication.com,Google
 DOMAIN-SUFFIX,google.ad,Google
 DOMAIN-SUFFIX,google.ae,Google
@@ -450,7 +450,7 @@ DOMAIN-SUFFIX,google.ws,Google
 DOMAIN-SUFFIX,googleacquisitionmigration.com,Google
 DOMAIN-SUFFIX,googleadapis.com,Google
 DOMAIN-SUFFIX,googleadservices-cn.com,Google
-DOMAIN-SUFFIX,googleadservices.com,Google
+DOMAIN-SUFFIX,googleadservices.com,🛑 全球拦截
 DOMAIN-SUFFIX,googleanalytics.com,Google
 DOMAIN-SUFFIX,googleapis-cn.com,Google
 DOMAIN-SUFFIX,googleapis.cn,Google
@@ -464,7 +464,7 @@ DOMAIN-SUFFIX,googlecapital.com,Google
 DOMAIN-SUFFIX,googlecert.net,Google
 DOMAIN-SUFFIX,googlecnapps.cn,Google
 DOMAIN-SUFFIX,googlecode.com,Google
-DOMAIN-SUFFIX,googlecommerce.com,Google
+DOMAIN-SUFFIX,googlecommerce.com,🛑 全球拦截
 DOMAIN-SUFFIX,googlecompare.co.uk,Google
 DOMAIN-SUFFIX,googledanmark.com,Google
 DOMAIN-SUFFIX,googledomains.com,Google
@@ -488,7 +488,7 @@ DOMAIN-SUFFIX,googlesource.com,Google
 DOMAIN-SUFFIX,googlestore.com,Google
 DOMAIN-SUFFIX,googlesverige.com,Google
 DOMAIN-SUFFIX,googlesyndication-cn.com,Google
-DOMAIN-SUFFIX,googlesyndication.com,Google
+DOMAIN-SUFFIX,googlesyndication.com,🛑 全球拦截
 DOMAIN-SUFFIX,googletagmanager-cn.com,Google
 DOMAIN-SUFFIX,googletagmanager.com,Google
 DOMAIN-SUFFIX,googletagservices-cn.com,Google

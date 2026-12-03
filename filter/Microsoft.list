@@ -246,7 +246,7 @@ DOMAIN-SUFFIX,live.eu,Microsoft
 DOMAIN-SUFFIX,live.net,Microsoft
 DOMAIN-SUFFIX,livetileedge.dsx.mp.microsoft.com.edgekey.net,Microsoft
 DOMAIN-SUFFIX,livingyourambition.com,Microsoft
-DOMAIN-SUFFIX,localytics.com,Microsoft
+DOMAIN-SUFFIX,localytics.com,🛑 全球拦截
 DOMAIN-SUFFIX,lync.cn,Microsoft
 DOMAIN-SUFFIX,lync.com,Microsoft
 DOMAIN-SUFFIX,m12.vc,Microsoft
@@ -409,7 +409,7 @@ DOMAIN-SUFFIX,mpnevolution.com,Microsoft
 DOMAIN-SUFFIX,ms-studiosmedia.com,Microsoft
 DOMAIN-SUFFIX,ms365surfaceoffer.com,Microsoft
 DOMAIN-SUFFIX,msa.akadns6.net,Microsoft
-DOMAIN-SUFFIX,msads.net,Microsoft
+DOMAIN-SUFFIX,msads.net,🛑 全球拦截
 DOMAIN-SUFFIX,msappproxy.cn,Microsoft
 DOMAIN-SUFFIX,msappproxy.net,Microsoft
 DOMAIN-SUFFIX,msauth.cn,Microsoft

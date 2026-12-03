@@ -1,12 +1,12 @@
 #https://yfamilys.com/rule/Twitter.list
 
-DOMAIN-SUFFIX,ads-twitter.com,Twitter
+DOMAIN-SUFFIX,ads-twitter.com,🛑 全球拦截
 DOMAIN-SUFFIX,cms-twdigitalassets.com,Twitter
 DOMAIN-SUFFIX,grok.com,Twitter
 DOMAIN-SUFFIX,periscope.tv,Twitter
 DOMAIN-SUFFIX,pscp.tv,Twitter
 DOMAIN-SUFFIX,t.co,Twitter
-DOMAIN-SUFFIX,tellapart.com,Twitter
+DOMAIN-SUFFIX,tellapart.com,🛑 全球拦截
 DOMAIN-SUFFIX,tweetdeck.com,Twitter
 DOMAIN-SUFFIX,twimg.co,Twitter
 DOMAIN-SUFFIX,twimg.com,Twitter

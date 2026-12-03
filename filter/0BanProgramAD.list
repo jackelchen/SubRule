@@ -437,20 +437,13 @@ DOMAIN-SUFFIX,mshow.fang.com,🛑 全球拦截
 DOMAIN-SUFFIX,tongji.home.soufun.com,🛑 全球拦截
 
 # Google
-DOMAIN-SUFFIX,admob.com,🛑 全球拦截
 DOMAIN-SUFFIX,ads.gmodules.com,🛑 全球拦截
 DOMAIN-SUFFIX,ads.google.com,🛑 全球拦截
 DOMAIN-SUFFIX,adservice.google.com,🛑 全球拦截
 DOMAIN-SUFFIX,afd.l.google.com,🛑 全球拦截
 DOMAIN-SUFFIX,badad.googleplex.com,🛑 全球拦截
 DOMAIN-SUFFIX,csi.gstatic.com,🛑 全球拦截
-DOMAIN-SUFFIX,doubleclick.com,🛑 全球拦截
-DOMAIN-SUFFIX,doubleclick.net,🛑 全球拦截
-DOMAIN-SUFFIX,google-analytics.com,🛑 全球拦截
-DOMAIN-SUFFIX,googleadservices.com,🛑 全球拦截
 DOMAIN-SUFFIX,googleadsserving.cn,🛑 全球拦截
-DOMAIN-SUFFIX,googlecommerce.com,🛑 全球拦截
-DOMAIN-SUFFIX,googlesyndication.com,🛑 全球拦截
 DOMAIN-SUFFIX,mobileads.google.com,🛑 全球拦截
 DOMAIN-SUFFIX,pagead-tpc.l.google.com,🛑 全球拦截
 DOMAIN-SUFFIX,pagead.google.com,🛑 全球拦截
@@ -680,14 +673,12 @@ DOMAIN-SUFFIX,applovin.com,🛑 全球拦截
 DOMAIN-SUFFIX,guangzhuiyuan.com,🛑 全球拦截
 
 # Twitter
-DOMAIN-SUFFIX,ads-twitter.com,🛑 全球拦截
 DOMAIN-SUFFIX,ads.twitter.com,🛑 全球拦截
 DOMAIN-SUFFIX,analytics.twitter.com,🛑 全球拦截
 DOMAIN-SUFFIX,p.twitter.com,🛑 全球拦截
 DOMAIN-SUFFIX,scribe.twitter.com,🛑 全球拦截
 DOMAIN-SUFFIX,syndication-o.twitter.com,🛑 全球拦截
 DOMAIN-SUFFIX,syndication.twitter.com,🛑 全球拦截
-DOMAIN-SUFFIX,tellapart.com,🛑 全球拦截
 DOMAIN-SUFFIX,urls.api.twitter.com,🛑 全球拦截
 
 # UC ali
