@@ -1,0 +1,6 @@
+#https://yfamilys.com/rule/Tmdb.list
+
+DOMAIN,tmdb-image-prod.b-cdn.net,Tmdb
+DOMAIN,tmdb-web-image-prod.b-cdn.net,Tmdb
+DOMAIN-SUFFIX,themoviedb.org,Tmdb
+DOMAIN-SUFFIX,tmdb.org,Tmdb
