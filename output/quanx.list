@@ -10528,6 +10528,11 @@ HOST-KEYWORD,musical.ly,自动选择
 HOST-KEYWORD,tiktok,自动选择
 USER-AGENT,TikTok*,自动选择
 
+# ===== Tmdb.list =====
+#https://yfamilys.com/rule/Tmdb.list
+HOST,tmdb-image-prod.b-cdn.net,自动选择
+HOST,tmdb-web-image-prod.b-cdn.net,自动选择
+
 # ===== Twitch.list =====
 #https://yfamilys.com/rule/Twitch.list
 HOST-SUFFIX,ext-twitch.tv,自动选择
