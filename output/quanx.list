@@ -8115,6 +8115,8 @@ HOST-SUFFIX,koyso.com,自动选择
 HOST-SUFFIX,gsa.apple.com,自动选择
 HOST-SUFFIX,developer.apple.com,自动选择
 HOST-SUFFIX,anisette-server.com,自动选择
+# 我的地盘
+HOST-SUFFIX,jkcn.cc.cd,direct
 
 # ===== 0sese.list =====
 # 涩涩
