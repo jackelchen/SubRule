@@ -8046,15 +8046,31 @@ HOST-SUFFIX,picjs.xyz,自动选择
 # 我超二
 HOST-SUFFIX,mikanani.me,冻鳗
 HOST-SUFFIX,dogemanga.com,冻鳗
-HOST-SUFFIX,copymanga.site,冻鳗
 HOST-SUFFIX,dmhy.org,冻鳗
 HOST-SUFFIX,nyaa.si,冻鳗
 HOST-SUFFIX,ani.rip,冻鳗
 HOST-SUFFIX,bgm.tv,冻鳗
-HOST-SUFFIX,copy3000.com,冻鳗
 HOST-SUFFIX,manhuagui.com,冻鳗
-HOST-SUFFIX,mangafunb.fun,冻鳗
 HOST-SUFFIX,hamreus.com,冻鳗
+#https://yfamilys.com/rule/CopyManga.list
+HOST-SUFFIX,copy-manga.com,冻鳗
+HOST-SUFFIX,mangafuna.xyz,冻鳗
+#https://raw.githubusercontent.com/idenpa/rule-idenpa/main/Rule/shadowrocket/list/copymanga.list
+HOST-SUFFIX,2025copy.com,冻鳗
+HOST-SUFFIX,2026copy.com,冻鳗
+HOST-SUFFIX,copy20.com,冻鳗
+HOST-SUFFIX,copy2000.online,冻鳗
+HOST-SUFFIX,copy2000.site,冻鳗
+HOST-SUFFIX,copy3000.com,冻鳗
+HOST-SUFFIX,copy4000.com,冻鳗
+HOST-SUFFIX,copy5000.com,冻鳗
+HOST-SUFFIX,manga-copy.com,冻鳗
+HOST-SUFFIX,mangacopy.com,冻鳗
+HOST-SUFFIX,mangafunb.fun,冻鳗
+HOST-SUFFIX,copymanga.com,冻鳗
+HOST-SUFFIX,copymanga.tv,冻鳗
+HOST-SUFFIX,copymanga.site,冻鳗
+HOST-SUFFIX,copymanga.org,冻鳗
 
 # ===== 0ban.list =====
 # 禁连
@@ -8080,31 +8096,6 @@ IP-CIDR,192.168.1.0/16,direct
 IP6-CIDR,fe80::/10,direct
 HOST-SUFFIX,cn,direct
 HOST-KEYWORD,-cn,direct
-
-# ===== 0games.list =====
-# 走日本节点
-# 内容：Dmm
-HOST-SUFFIX,akabeesoft2.com,日本节点
-HOST-SUFFIX,akabeesoft3.com,日本节点
-HOST-SUFFIX,akatsukiworks.com,日本节点
-HOST-SUFFIX,alicesoft.com,日本节点
-HOST-SUFFIX,cosmiccute.com,日本节点
-HOST-SUFFIX,ddo.jp,日本节点
-HOST-SUFFIX,dmm-extension.com,日本节点
-HOST-SUFFIX,dmm.co.jp,日本节点
-HOST-SUFFIX,dmm.com,日本节点
-HOST-SUFFIX,dmm.hk,日本节点
-HOST-SUFFIX,hibiki-site.com,日本节点
-HOST-SUFFIX,minori.ph,日本节点
-HOST-SUFFIX,tenco.cc,日本节点
-HOST-SUFFIX,wheel-soft.com,日本节点
-
-# ===== 0mynetwork.list =====
-#自有域名相关
-HOST-SUFFIX,cloudns.org,MyNetwork
-HOST-SUFFIX,cloudns.net,MyNetwork
-HOST-SUFFIX,cloudflare.com,MyNetwork
-HOST-SUFFIX,workers.dev,MyNetwork
 
 # ===== 0proxy.list =====
 # 走proxy
@@ -8198,6 +8189,130 @@ HOST-KEYWORD,openai,OpenAI
 IP-CIDR,24.199.123.28/32,OpenAI,no-resolve
 IP-CIDR,64.23.132.171/32,OpenAI,no-resolve
 IP-ASN,20473,OpenAI,no-resolve
+
+# ===== CloudNS.list =====
+#https://yfamilys.com/rule/CloudNS.list
+HOST-SUFFIX,cloudns.org,自动选择
+HOST-SUFFIX,cloudns.net,自动选择
+HOST-SUFFIX,cloudns.nz,自动选择
+HOST-SUFFIX,cloudns.ph,自动选择
+
+# ===== Cloudflare.list =====
+#https://yfamilys.com/rule/Cloudflare.list
+HOST-SUFFIX,argotunnel.com,自动选择
+HOST-SUFFIX,browser.run,自动选择
+HOST-SUFFIX,cf-china.info,自动选择
+HOST-SUFFIX,cf-ipfs.com,自动选择
+HOST-SUFFIX,cf-ns.com,自动选择
+HOST-SUFFIX,cf-ns.net,自动选择
+HOST-SUFFIX,cf-ns.site,自动选择
+HOST-SUFFIX,cf-ns.tech,自动选择
+HOST-SUFFIX,cfargotunnel.com,自动选择
+HOST-SUFFIX,cfdata.org,自动选择
+HOST-SUFFIX,cfl.re,自动选择
+HOST-SUFFIX,cftest5.cn,自动选择
+HOST-SUFFIX,cftest6.cn,自动选择
+HOST-SUFFIX,cftest7.com,自动选择
+HOST-SUFFIX,cftest8.com,自动选择
+HOST-SUFFIX,cloudflare-cn.com,自动选择
+HOST-SUFFIX,cloudflare-ech.com,自动选择
+HOST-SUFFIX,cloudflare-esni.com,自动选择
+HOST-SUFFIX,cloudflare-gateway.com,自动选择
+HOST-SUFFIX,cloudflare-quic.com,自动选择
+HOST-SUFFIX,cloudflare-terms-of-service-abuse.com,自动选择
+HOST-SUFFIX,cloudflare.app,自动选择
+HOST-SUFFIX,cloudflare.com,自动选择
+HOST-SUFFIX,cloudflare.dev,自动选择
+HOST-SUFFIX,cloudflare.net,自动选择
+HOST-SUFFIX,cloudflare.pay,自动选择
+HOST-SUFFIX,cloudflare.tv,自动选择
+HOST-SUFFIX,cloudflareaccess.com,自动选择
+HOST-SUFFIX,cloudflareanycast.net,自动选择
+HOST-SUFFIX,cloudflareapps.com,自动选择
+HOST-SUFFIX,cloudflarebolt.com,自动选择
+HOST-SUFFIX,cloudflarebrowser.com,自动选择
+HOST-SUFFIX,cloudflarechallenge.com,自动选择
+HOST-SUFFIX,cloudflarechina.cn,自动选择
+HOST-SUFFIX,cloudflareclient.com,自动选择
+HOST-SUFFIX,cloudflarecn.net,自动选择
+HOST-SUFFIX,cloudflarecp.com,自动选择
+HOST-SUFFIX,cloudflareglobal.net,自动选择
+HOST-SUFFIX,cloudflareinsights-cn.com,自动选择
+HOST-SUFFIX,cloudflareinsights.com,自动选择
+HOST-SUFFIX,cloudflareok.com,自动选择
+HOST-SUFFIX,cloudflarepartners.com,自动选择
+HOST-SUFFIX,cloudflareperf.com,自动选择
+HOST-SUFFIX,cloudflareportal.com,自动选择
+HOST-SUFFIX,cloudflarepreview.com,自动选择
+HOST-SUFFIX,cloudflareprod.com,自动选择
+HOST-SUFFIX,cloudflareregistrar.com,自动选择
+HOST-SUFFIX,cloudflareresearch.com,自动选择
+HOST-SUFFIX,cloudflareresolve.com,自动选择
+HOST-SUFFIX,cloudflaressl.com,自动选择
+HOST-SUFFIX,cloudflarestaging.com,自动选择
+HOST-SUFFIX,cloudflarestorage.com,自动选择
+HOST-SUFFIX,cloudflarestoragegw.com,自动选择
+HOST-SUFFIX,cloudflarestream.com,自动选择
+HOST-SUFFIX,cloudflaresupport.com,自动选择
+HOST-SUFFIX,cloudflaretest.com,自动选择
+HOST-SUFFIX,cloudflarewarp.com,自动选择
+HOST-SUFFIX,cloudflareworkers.com,自动选择
+HOST-SUFFIX,encryptedsni.com,自动选择
+HOST-SUFFIX,every1dns.net,自动选择
+HOST-SUFFIX,foundationdns.com,自动选择
+HOST-SUFFIX,foundationdns.net,自动选择
+HOST-SUFFIX,foundationdns.org,自动选择
+HOST-SUFFIX,imagedelivery.net,自动选择
+HOST-SUFFIX,isbgpsafeyet.com,自动选择
+HOST-SUFFIX,one.one.one,自动选择
+HOST-SUFFIX,one.one.one.one,自动选择
+HOST-SUFFIX,pacloudflare.com,自动选择
+HOST-SUFFIX,r2.dev,自动选择
+HOST-SUFFIX,trycloudflare.com,自动选择
+HOST-SUFFIX,videodelivery.net,自动选择
+HOST-SUFFIX,warp.plus,自动选择
+IP-CIDR,103.21.244.0/22,自动选择,no-resolve
+IP-CIDR,103.22.200.0/22,自动选择,no-resolve
+IP-CIDR,103.31.4.0/22,自动选择,no-resolve
+IP-CIDR,104.16.0.0/13,自动选择,no-resolve
+IP-CIDR,104.24.0.0/14,自动选择,no-resolve
+IP-CIDR,108.162.192.0/18,自动选择,no-resolve
+IP-CIDR,131.0.72.0/22,自动选择,no-resolve
+IP-CIDR,141.101.64.0/18,自动选择,no-resolve
+IP-CIDR,162.158.0.0/15,自动选择,no-resolve
+IP-CIDR,172.64.0.0/13,自动选择,no-resolve
+IP-CIDR,173.245.48.0/20,自动选择,no-resolve
+IP-CIDR,188.114.96.0/20,自动选择,no-resolve
+IP-CIDR,190.93.240.0/20,自动选择,no-resolve
+IP-CIDR,197.234.240.0/22,自动选择,no-resolve
+IP-CIDR,198.41.128.0/17,自动选择,no-resolve
+IP6-CIDR,2400:cb00::/32,自动选择,no-resolve
+IP6-CIDR,2405:8100::/32,自动选择,no-resolve
+IP6-CIDR,2405:b500::/32,自动选择,no-resolve
+IP6-CIDR,2606:4700::/32,自动选择,no-resolve
+IP6-CIDR,2803:f800::/32,自动选择,no-resolve
+IP6-CIDR,2a06:98c0::/29,自动选择,no-resolve
+IP6-CIDR,2c0f:f248::/32,自动选择,no-resolve
+
+# ===== DMM.list =====
+#https://yfamilys.com/rule/DMM.list
+HOST-SUFFIX,akabeesoft2.com,日本节点
+HOST-SUFFIX,akabeesoft3.com,日本节点
+HOST-SUFFIX,akatsukiworks.com,日本节点
+HOST-SUFFIX,alicesoft.com,日本节点
+HOST-SUFFIX,api-p.videomarket.jp,日本节点
+HOST-SUFFIX,cosmiccute.com,日本节点
+HOST-SUFFIX,ddo.jp,日本节点
+HOST-SUFFIX,dmm-extension.com,日本节点
+HOST-SUFFIX,dmm.co.jp,日本节点
+HOST-SUFFIX,dmm.com,日本节点
+HOST-SUFFIX,dmm.hk,日本节点
+HOST-SUFFIX,dmmapis.com,日本节点
+HOST-SUFFIX,dmmrex.com,日本节点
+HOST-SUFFIX,hibiki-site.com,日本节点
+HOST-SUFFIX,minori.ph,日本节点
+HOST-SUFFIX,tenco.cc,日本节点
+HOST-SUFFIX,wheel-soft.com,日本节点
 
 # ===== Discord.list =====
 #https://yfamilys.com/rule/Discord.list
