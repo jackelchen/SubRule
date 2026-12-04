@@ -20,3 +20,6 @@ DOMAIN-SUFFIX,koyso.com,♻️ 自动选择
 DOMAIN-SUFFIX,gsa.apple.com,♻️ 自动选择
 DOMAIN-SUFFIX,developer.apple.com,♻️ 自动选择
 DOMAIN-SUFFIX,anisette-server.com,♻️ 自动选择
+
+# 我的地盘
+DOMAIN-SUFFIX,jkcn.cc.cd,🌐 我的地盘
