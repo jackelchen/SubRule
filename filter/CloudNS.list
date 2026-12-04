@@ -1,0 +1,6 @@
+#https://yfamilys.com/rule/CloudNS.list
+
+DOMAIN-SUFFIX,cloudns.org,CloudNS
+DOMAIN-SUFFIX,cloudns.net,CloudNS
+DOMAIN-SUFFIX,cloudns.nz,CloudNS
+DOMAIN-SUFFIX,cloudns.ph,CloudNS
