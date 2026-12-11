@@ -8044,33 +8044,31 @@ HOST-SUFFIX,picjs.xyz,自动选择
 
 # ===== 0anime.list =====
 # 我超二
-HOST-SUFFIX,mikanani.me,冻鳗
-HOST-SUFFIX,dogemanga.com,冻鳗
-HOST-SUFFIX,dmhy.org,冻鳗
-HOST-SUFFIX,nyaa.si,冻鳗
-HOST-SUFFIX,ani.rip,冻鳗
-HOST-SUFFIX,bgm.tv,冻鳗
-HOST-SUFFIX,manhuagui.com,冻鳗
-HOST-SUFFIX,hamreus.com,冻鳗
+HOST-SUFFIX,mikanani.me,自动选择
+HOST-SUFFIX,dogemanga.com,自动选择
+HOST-SUFFIX,ani.rip,自动选择
+HOST-SUFFIX,bgm.tv,自动选择
+HOST-SUFFIX,manhuagui.com,自动选择
+HOST-SUFFIX,hamreus.com,自动选择
 #https://yfamilys.com/rule/CopyManga.list
-HOST-SUFFIX,copy-manga.com,冻鳗
-HOST-SUFFIX,mangafuna.xyz,冻鳗
+HOST-SUFFIX,copy-manga.com,自动选择
+HOST-SUFFIX,mangafuna.xyz,自动选择
 #https://raw.githubusercontent.com/idenpa/rule-idenpa/main/Rule/shadowrocket/list/copymanga.list
-HOST-SUFFIX,2025copy.com,冻鳗
-HOST-SUFFIX,2026copy.com,冻鳗
-HOST-SUFFIX,copy20.com,冻鳗
-HOST-SUFFIX,copy2000.online,冻鳗
-HOST-SUFFIX,copy2000.site,冻鳗
-HOST-SUFFIX,copy3000.com,冻鳗
-HOST-SUFFIX,copy4000.com,冻鳗
-HOST-SUFFIX,copy5000.com,冻鳗
-HOST-SUFFIX,manga-copy.com,冻鳗
-HOST-SUFFIX,mangacopy.com,冻鳗
-HOST-SUFFIX,mangafunb.fun,冻鳗
-HOST-SUFFIX,copymanga.com,冻鳗
-HOST-SUFFIX,copymanga.tv,冻鳗
-HOST-SUFFIX,copymanga.site,冻鳗
-HOST-SUFFIX,copymanga.org,冻鳗
+HOST-SUFFIX,2025copy.com,自动选择
+HOST-SUFFIX,2026copy.com,自动选择
+HOST-SUFFIX,copy20.com,自动选择
+HOST-SUFFIX,copy2000.online,自动选择
+HOST-SUFFIX,copy2000.site,自动选择
+HOST-SUFFIX,copy3000.com,自动选择
+HOST-SUFFIX,copy4000.com,自动选择
+HOST-SUFFIX,copy5000.com,自动选择
+HOST-SUFFIX,manga-copy.com,自动选择
+HOST-SUFFIX,mangacopy.com,自动选择
+HOST-SUFFIX,mangafunb.fun,自动选择
+HOST-SUFFIX,copymanga.com,自动选择
+HOST-SUFFIX,copymanga.tv,自动选择
+HOST-SUFFIX,copymanga.site,自动选择
+HOST-SUFFIX,copymanga.org,自动选择
 
 # ===== 0ban.list =====
 # 禁连
@@ -8120,31 +8118,24 @@ HOST-SUFFIX,jkcn.cc.cd,direct
 
 # ===== 0sese.list =====
 # 涩涩
-HOST-SUFFIX,torkitty.com,瑟瑟发抖
-HOST-KEYWORD,hacg,瑟瑟发抖
-HOST-KEYWORD,missav,瑟瑟发抖
-HOST-KEYWORD,jav,瑟瑟发抖
-HOST-SUFFIX,t66y.com,瑟瑟发抖
-HOST-SUFFIX,wikawika.xyz,瑟瑟发抖
-HOST-SUFFIX,tipatipa.xyz,瑟瑟发抖
-HOST-SUFFIX,diwodiwo.xyz,瑟瑟发抖
-HOST-SUFFIX,picacomic.com,瑟瑟发抖
-HOST-SUFFIX,spring-plus.net,瑟瑟发抖
-HOST-SUFFIX,south-plus.net,瑟瑟发抖
-HOST-SUFFIX,cool18.com,瑟瑟发抖
-HOST-SUFFIX,huangguo1.com,瑟瑟发抖
-HOST-SUFFIX,mypikpak.com,瑟瑟发抖
-HOST-SUFFIX,91porn.com,瑟瑟发抖
-HOST-SUFFIX,avocean1.cyou,瑟瑟发抖
-HOST-SUFFIX,pornhub.com,瑟瑟发抖
-HOST-SUFFIX,postimg.cc,瑟瑟发抖
-HOST-SUFFIX,imgccc.com,瑟瑟发抖
-HOST-SUFFIX,robothumb.com,瑟瑟发抖
-HOST-SUFFIX,hotzcam.com,瑟瑟发抖
-HOST-SUFFIX,bikaios.xyz,瑟瑟发抖
-HOST-KEYWORD,jmdan,瑟瑟发抖
-HOST-KEYWORD,jmapp,瑟瑟发抖
-HOST-KEYWORD,jmapi,瑟瑟发抖
+HOST-SUFFIX,torkitty.com,自动选择
+HOST-KEYWORD,hacg,自动选择
+HOST-KEYWORD,missav,自动选择
+HOST-KEYWORD,jav,自动选择
+HOST-SUFFIX,wikawika.xyz,自动选择
+HOST-SUFFIX,tipatipa.xyz,自动选择
+HOST-SUFFIX,diwodiwo.xyz,自动选择
+HOST-SUFFIX,spring-plus.net,自动选择
+HOST-SUFFIX,huangguo1.com,自动选择
+HOST-SUFFIX,avocean1.cyou,自动选择
+HOST-SUFFIX,postimg.cc,自动选择
+HOST-SUFFIX,imgccc.com,自动选择
+HOST-SUFFIX,robothumb.com,自动选择
+HOST-SUFFIX,hotzcam.com,自动选择
+HOST-SUFFIX,bikaios.xyz,自动选择
+HOST-KEYWORD,jmdan,自动选择
+HOST-KEYWORD,jmapp,自动选择
+HOST-KEYWORD,jmapi,自动选择
 
 # ===== Bahamut.list =====
 #https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Bahamut.list
