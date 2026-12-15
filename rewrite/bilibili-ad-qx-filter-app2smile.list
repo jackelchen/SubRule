@@ -1,0 +1,6 @@
+﻿# bilibili去广告8.13(>=iOS15)
+# 仓库地址 https://github.com/app2smile/rules
+# 开屏页广告,推荐页广告,动态(最常访问/推荐话题/列表广告),视频播放页面(up主推荐广告)
+
+# h2下会请求这个,但请求会很慢发出
+HOST,grpc.biliapi.net,REJECT
