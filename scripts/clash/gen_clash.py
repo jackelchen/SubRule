@@ -78,6 +78,22 @@ def gen_group_line(stem: str) -> str:
     return POLICY_GROUP_TEMPLATE.format(name=stem)
 
 
+def _is_manual_ruleset(ln: str) -> bool:
+    """判断是否为 0 开头手动 ruleset（URL 里含 /filter/0xxx.list 或 GEOIP/FINAL）。"""
+    if not ln.startswith("ruleset="):
+        return False
+    # GEOIP / FINAL 这类系统 ruleset 也视为手动
+    if "[]GEOIP" in ln or "[]FINAL" in ln:
+        return True
+    # URL 引用 /filter/0xxx.list
+    return "/filter/0" in ln
+
+
+def _is_manual_group(ln: str) -> bool:
+    """判断是否为手动策略组（不在 auto 集合里的都算）。"""
+    return ln.startswith("custom_proxy_group=")
+
+
 def replace_lineset(
     lines: list[str],
     begin: str,
@@ -85,12 +101,16 @@ def replace_lineset(
     new_lines: list[str],
     match_auto,
     anchor_kw: str,
+    *,
+    skip_manual: bool = True,
 ) -> list[str]:
     """自举式替换指定区段。
 
     若已存在 begin/end 标记 -> 只替换标记之间内容。
     否则 -> 删除所有符合 match_auto 的行，
-          再把标记区插到第一个以 anchor_kw 开头的（手动）行之前，
+          再把标记区插到：
+            - skip_manual=True: 跳过手动 0 开头 ruleset，插在手动之后
+            - skip_manual=False: 找第一个 anchor_kw 行之前（原有行为）
           找不到则追加到末尾。
     """
     try:
@@ -102,10 +122,18 @@ def replace_lineset(
 
     kept = [ln for ln in lines if not match_auto(ln)]
     anchor = len(kept)  # 默认追加到末尾
-    for i, ln in enumerate(kept):
-        if ln.startswith(anchor_kw):
-            anchor = i
-            break
+
+    if skip_manual and anchor_kw == "ruleset=":
+        # 跳过所有 0 开头手动 ruleset + GEOIP/FINAL，插在手动区段之后
+        i = 0
+        while i < len(kept) and (_is_manual_ruleset(kept[i]) or not kept[i].startswith("ruleset=")):
+            i += 1
+        anchor = i
+    else:
+        for i, ln in enumerate(kept):
+            if ln.startswith(anchor_kw):
+                anchor = i
+                break
     return kept[:anchor] + new_lines + kept[anchor:]
 
 
