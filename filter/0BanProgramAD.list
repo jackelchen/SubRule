@@ -1118,3 +1118,17 @@ DOMAIN-SUFFIX,track.hujiang.com,🛑 全球拦截
 DOMAIN-SUFFIX,tracker.yhd.com,🛑 全球拦截
 DOMAIN-SUFFIX,tralog.ganji.com,🛑 全球拦截
 DOMAIN-SUFFIX,up.qingdaonews.com,🛑 全球拦截
+
+# === 从各站点 list 移来的广告规则 ===
+DOMAIN-SUFFIX,admob.com,🛑 全球拦截
+DOMAIN-SUFFIX,doubleclick-cn.net,🛑 全球拦截
+DOMAIN-SUFFIX,doubleclick.com,🛑 全球拦截
+DOMAIN-SUFFIX,doubleclick.net,🛑 全球拦截
+DOMAIN-SUFFIX,google-analytics.com,🛑 全球拦截
+DOMAIN-SUFFIX,googleadservices.com,🛑 全球拦截
+DOMAIN-SUFFIX,googlecommerce.com,🛑 全球拦截
+DOMAIN-SUFFIX,googlesyndication.com,🛑 全球拦截
+DOMAIN-SUFFIX,localytics.com,🛑 全球拦截
+DOMAIN-SUFFIX,msads.net,🛑 全球拦截
+DOMAIN-SUFFIX,ads-twitter.com,🛑 全球拦截
+DOMAIN-SUFFIX,tellapart.com,🛑 全球拦截
