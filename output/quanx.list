@@ -1652,6 +1652,19 @@ HOST-SUFFIX,track.hujiang.com,reject
 HOST-SUFFIX,tracker.yhd.com,reject
 HOST-SUFFIX,tralog.ganji.com,reject
 HOST-SUFFIX,up.qingdaonews.com,reject
+# === 从各站点 list 移来的广告规则 ===
+HOST-SUFFIX,admob.com,reject
+HOST-SUFFIX,doubleclick-cn.net,reject
+HOST-SUFFIX,doubleclick.com,reject
+HOST-SUFFIX,doubleclick.net,reject
+HOST-SUFFIX,google-analytics.com,reject
+HOST-SUFFIX,googleadservices.com,reject
+HOST-SUFFIX,googlecommerce.com,reject
+HOST-SUFFIX,googlesyndication.com,reject
+HOST-SUFFIX,localytics.com,reject
+HOST-SUFFIX,msads.net,reject
+HOST-SUFFIX,ads-twitter.com,reject
+HOST-SUFFIX,tellapart.com,reject
 
 # ===== 0ProxyGFWlist.list =====
 #https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ProxyGFWlist.list
@@ -8095,6 +8108,10 @@ IP6-CIDR,fe80::/10,direct
 HOST-SUFFIX,cn,direct
 HOST-KEYWORD,-cn,direct
 
+# ===== 0mydomain.list =====
+# 我的地盘 - 独立文件避免 subconverter ruleset 覆盖策略
+HOST-SUFFIX,jkcn.cc.cd,direct
+
 # ===== 0proxy.list =====
 # 走proxy
 HOST-SUFFIX,gamer520.com,自动选择
@@ -8113,8 +8130,6 @@ HOST-SUFFIX,koyso.com,自动选择
 HOST-SUFFIX,gsa.apple.com,自动选择
 HOST-SUFFIX,developer.apple.com,自动选择
 HOST-SUFFIX,anisette-server.com,自动选择
-# 我的地盘
-HOST-SUFFIX,jkcn.cc.cd,direct
 
 # ===== 0sese.list =====
 # 涩涩
@@ -8989,7 +9004,7 @@ HOST-SUFFIX,abc.xyz,自动选择
 HOST-SUFFIX,adgoogle.net,自动选择
 HOST-SUFFIX,admeld.com,自动选择
 HOST-SUFFIX,admob-cn.com,自动选择
-HOST-SUFFIX,admob.com,reject
+# [COMMENTED] DOMAIN-SUFFIX,admob.com,🛑 全球拦截  ← ruleset 会覆盖策略,已移至 0BanProgramAD.list
 HOST-SUFFIX,adsense.com,自动选择
 HOST-SUFFIX,adsensecustomsearchads.com,自动选择
 HOST-SUFFIX,adsenseformobileapps.com,自动选择
@@ -9172,9 +9187,9 @@ HOST-SUFFIX,dialogflow.com,自动选择
 HOST-SUFFIX,digisfera.com,自动选择
 HOST-SUFFIX,digitalassetlinks.org,自动选择
 HOST-SUFFIX,digitalattackmap.com,自动选择
-HOST-SUFFIX,doubleclick-cn.net,reject
-HOST-SUFFIX,doubleclick.com,reject
-HOST-SUFFIX,doubleclick.net,reject
+# [COMMENTED] DOMAIN-SUFFIX,doubleclick-cn.net,🛑 全球拦截  ← ruleset 会覆盖策略,已移至 0BanProgramAD.list
+# [COMMENTED] DOMAIN-SUFFIX,doubleclick.com,🛑 全球拦截  ← ruleset 会覆盖策略,已移至 0BanProgramAD.list
+# [COMMENTED] DOMAIN-SUFFIX,doubleclick.net,🛑 全球拦截  ← ruleset 会覆盖策略,已移至 0BanProgramAD.list
 HOST-SUFFIX,episodic.com,自动选择
 HOST-SUFFIX,fastlane.ci,自动选择
 HOST-SUFFIX,fastlane.tools,自动选择
@@ -9227,7 +9242,7 @@ HOST-SUFFIX,googel.com,自动选择
 HOST-SUFFIX,googil.com,自动选择
 HOST-SUFFIX,googl.com,自动选择
 HOST-SUFFIX,google-analytics-cn.com,自动选择
-HOST-SUFFIX,google-analytics.com,reject
+# [COMMENTED] DOMAIN-SUFFIX,google-analytics.com,🛑 全球拦截  ← ruleset 会覆盖策略,已移至 0BanProgramAD.list
 HOST-SUFFIX,google-syndication.com,自动选择
 HOST-SUFFIX,google.ad,自动选择
 HOST-SUFFIX,google.ae,自动选择
@@ -9427,7 +9442,7 @@ HOST-SUFFIX,google.ws,自动选择
 HOST-SUFFIX,googleacquisitionmigration.com,自动选择
 HOST-SUFFIX,googleadapis.com,自动选择
 HOST-SUFFIX,googleadservices-cn.com,自动选择
-HOST-SUFFIX,googleadservices.com,reject
+# [COMMENTED] DOMAIN-SUFFIX,googleadservices.com,🛑 全球拦截  ← ruleset 会覆盖策略,已移至 0BanProgramAD.list
 HOST-SUFFIX,googleanalytics.com,自动选择
 HOST-SUFFIX,googleapis-cn.com,自动选择
 HOST-SUFFIX,googleapis.cn,自动选择
@@ -9441,7 +9456,7 @@ HOST-SUFFIX,googlecapital.com,自动选择
 HOST-SUFFIX,googlecert.net,自动选择
 HOST-SUFFIX,googlecnapps.cn,自动选择
 HOST-SUFFIX,googlecode.com,自动选择
-HOST-SUFFIX,googlecommerce.com,reject
+# [COMMENTED] DOMAIN-SUFFIX,googlecommerce.com,🛑 全球拦截  ← ruleset 会覆盖策略,已移至 0BanProgramAD.list
 HOST-SUFFIX,googlecompare.co.uk,自动选择
 HOST-SUFFIX,googledanmark.com,自动选择
 HOST-SUFFIX,googledomains.com,自动选择
@@ -9465,7 +9480,7 @@ HOST-SUFFIX,googlesource.com,自动选择
 HOST-SUFFIX,googlestore.com,自动选择
 HOST-SUFFIX,googlesverige.com,自动选择
 HOST-SUFFIX,googlesyndication-cn.com,自动选择
-HOST-SUFFIX,googlesyndication.com,reject
+# [COMMENTED] DOMAIN-SUFFIX,googlesyndication.com,🛑 全球拦截  ← ruleset 会覆盖策略,已移至 0BanProgramAD.list
 HOST-SUFFIX,googletagmanager-cn.com,自动选择
 HOST-SUFFIX,googletagmanager.com,自动选择
 HOST-SUFFIX,googletagservices-cn.com,自动选择
@@ -9923,7 +9938,7 @@ HOST-SUFFIX,live.eu,自动选择
 HOST-SUFFIX,live.net,自动选择
 HOST-SUFFIX,livetileedge.dsx.mp.microsoft.com.edgekey.net,自动选择
 HOST-SUFFIX,livingyourambition.com,自动选择
-HOST-SUFFIX,localytics.com,reject
+# [COMMENTED] DOMAIN-SUFFIX,localytics.com,🛑 全球拦截  ← ruleset 会覆盖策略,已移至 0BanProgramAD.list
 HOST-SUFFIX,lync.cn,自动选择
 HOST-SUFFIX,lync.com,自动选择
 HOST-SUFFIX,m12.vc,自动选择
@@ -10086,7 +10101,7 @@ HOST-SUFFIX,mpnevolution.com,自动选择
 HOST-SUFFIX,ms-studiosmedia.com,自动选择
 HOST-SUFFIX,ms365surfaceoffer.com,自动选择
 HOST-SUFFIX,msa.akadns6.net,自动选择
-HOST-SUFFIX,msads.net,reject
+# [COMMENTED] DOMAIN-SUFFIX,msads.net,🛑 全球拦截  ← ruleset 会覆盖策略,已移至 0BanProgramAD.list
 HOST-SUFFIX,msappproxy.cn,自动选择
 HOST-SUFFIX,msappproxy.net,自动选择
 HOST-SUFFIX,msauth.cn,自动选择
@@ -10588,13 +10603,13 @@ IP-CIDR,99.181.64.0/18,自动选择,no-resolve
 
 # ===== Twitter.list =====
 #https://yfamilys.com/rule/Twitter.list
-HOST-SUFFIX,ads-twitter.com,reject
+# [COMMENTED] DOMAIN-SUFFIX,ads-twitter.com,🛑 全球拦截  ← ruleset 会覆盖策略,已移至 0BanProgramAD.list
 HOST-SUFFIX,cms-twdigitalassets.com,自动选择
 HOST-SUFFIX,grok.com,自动选择
 HOST-SUFFIX,periscope.tv,自动选择
 HOST-SUFFIX,pscp.tv,自动选择
 HOST-SUFFIX,t.co,自动选择
-HOST-SUFFIX,tellapart.com,reject
+# [COMMENTED] DOMAIN-SUFFIX,tellapart.com,🛑 全球拦截  ← ruleset 会覆盖策略,已移至 0BanProgramAD.list
 HOST-SUFFIX,tweetdeck.com,自动选择
 HOST-SUFFIX,twimg.co,自动选择
 HOST-SUFFIX,twimg.com,自动选择
