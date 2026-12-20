@@ -8092,9 +8092,6 @@ HOST-SUFFIX,updates-http.cdn-apple.com,reject
 HOST-SUFFIX,xp.apple.com,reject
 #农行
 HOST-SUFFIX,msmp.abchina.com.cn,reject
-#起点
-HOST-SUFFIX,pgdt.gdtimg.com,reject
-HOST-SUFFIX,pgdt.gtimg.cn,reject
 
 # ===== 0direct.list =====
 # 直连
@@ -10415,6 +10412,11 @@ HOST-SUFFIX,pixiv.me,自动选择
 HOST-SUFFIX,pixiv.net,自动选择
 HOST-SUFFIX,pixiv.org,自动选择
 HOST-SUFFIX,pximg.net,自动选择
+
+# ===== Qidian.list =====
+#起点广告
+HOST-SUFFIX,pgdt.gdtimg.com,direct
+HOST-SUFFIX,pgdt.gtimg.cn,direct
 
 # ===== Reddit.list =====
 #https://yfamilys.com/rule/Reddit.list
