@@ -19,7 +19,8 @@
     "🌸 瑟瑟发抖": "瑟瑟发抖",
     "ChatGPT": "OpenAI",
     "NetEaseMusic": "NetEaseMusic",
-    "OpenAI": "OpenAI"
+    "OpenAI": "OpenAI",
+    "Qidian": "direct"
   },
   "default_policy": "自动选择",
   "final_policy": "direct",
