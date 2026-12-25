@@ -52,7 +52,9 @@ jobs:
         run: |
           for url in \
             https://purge.jsdelivr.net/gh/jackelchen/SubRule@main/output/quanx.list \
-            https://purge.jsdelivr.net/gh/jackelchen/SubRule@main/output/clash.ini ; do
+            https://purge.jsdelivr.net/gh/jackelchen/SubRule@main/output/clash.ini \
+            https://purge.jsdelivr.net/gh/jackelchen/SubRule@main/rewrite/ \
+            https://purge.jsdelivr.net/gh/jackelchen/SubRule@main/filter/ ; do
             code=$(curl -s -o /dev/null -w "%{http_code}" "$url")
             echo "purge $url -> HTTP $code"
           done
