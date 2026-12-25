@@ -1852,7 +1852,6 @@ HOST-SUFFIX,8964museum.com,自动选择
 HOST-SUFFIX,8news.com.tw,自动选择
 HOST-SUFFIX,8z1.net,自动选择
 HOST-SUFFIX,91dasai.com,自动选择
-HOST-SUFFIX,91porn.com,自动选择
 HOST-SUFFIX,91porny.com,自动选择
 HOST-SUFFIX,91vps.club,自动选择
 HOST-SUFFIX,92ccav.com,自动选择
@@ -2845,7 +2844,6 @@ HOST-SUFFIX,constitutionalism.solutions,自动选择
 HOST-SUFFIX,contactmagazine.net,自动选择
 HOST-SUFFIX,convio.net,自动选择
 HOST-SUFFIX,coobay.com,自动选择
-HOST-SUFFIX,cool18.com,自动选择
 HOST-SUFFIX,coolaler.com,自动选择
 HOST-SUFFIX,coolder.com,自动选择
 HOST-SUFFIX,coolloud.org.tw,自动选择
@@ -3068,7 +3066,6 @@ HOST-SUFFIX,dm530.net,自动选择
 HOST-SUFFIX,dma.mil,自动选择
 HOST-SUFFIX,dmc.nico,自动选择
 HOST-SUFFIX,dmcdn.net,自动选择
-HOST-SUFFIX,dmhy.org,自动选择
 HOST-SUFFIX,dmm.co.jp,自动选择
 HOST-SUFFIX,dmm.com,自动选择
 HOST-SUFFIX,dns-dns.com,自动选择
@@ -3237,7 +3234,6 @@ HOST-SUFFIX,edubridge.com,自动选择
 HOST-SUFFIX,edupro.org,自动选择
 HOST-SUFFIX,edx-cdn.org,自动选择
 HOST-SUFFIX,eesti.ee,自动选择
-HOST-SUFFIX,eevpn.com,自动选择
 HOST-SUFFIX,efcc.org.hk,自动选择
 HOST-SUFFIX,effers.com,自动选择
 HOST-SUFFIX,efksoft.com,自动选择
@@ -3938,7 +3934,6 @@ HOST-SUFFIX,graphis.ne.jp,自动选择
 HOST-SUFFIX,graphql.org,自动选择
 HOST-SUFFIX,gravatar.com,自动选择
 HOST-SUFFIX,greasespot.net,自动选择
-HOST-SUFFIX,greasyfork.org,自动选择
 HOST-SUFFIX,great-firewall.com,自动选择
 HOST-SUFFIX,great-roc.org,自动选择
 HOST-SUFFIX,greatfire.org,自动选择
@@ -5229,7 +5224,6 @@ HOST-SUFFIX,mynetav.org,自动选择
 HOST-SUFFIX,mynumber.org,自动选择
 HOST-SUFFIX,myparagliding.com,自动选择
 HOST-SUFFIX,mypicture.info,自动选择
-HOST-SUFFIX,mypikpak.com,自动选择
 HOST-SUFFIX,mypop3.net,自动选择
 HOST-SUFFIX,mypop3.org,自动选择
 HOST-SUFFIX,mypopescu.com,自动选择
@@ -5462,8 +5456,6 @@ HOST-SUFFIX,nvquan.org,自动选择
 HOST-SUFFIX,nvtongzhisheng.org,自动选择
 HOST-SUFFIX,nwtca.org,自动选择
 HOST-SUFFIX,ny.stgloballink.com,自动选择
-HOST-SUFFIX,nyaa.eu,自动选择
-HOST-SUFFIX,nyaa.si,自动选择
 HOST-SUFFIX,nybooks.com,自动选择
 HOST-SUFFIX,nydus.ca,自动选择
 HOST-SUFFIX,nyinfor.com,自动选择
@@ -5712,8 +5704,6 @@ HOST-SUFFIX,phprcdn.com,自动选择
 HOST-SUFFIX,phptutorial.net,自动选择
 HOST-SUFFIX,phuquocservices.com,自动选择
 HOST-SUFFIX,piaotia.com,自动选择
-HOST-SUFFIX,picacomic.com,自动选择
-HOST-SUFFIX,picacomiccn.com,自动选择
 HOST-SUFFIX,picgo.net,自动选择
 HOST-SUFFIX,picidae.net,自动选择
 HOST-SUFFIX,picsart.com,自动选择
@@ -5800,7 +5790,6 @@ HOST-SUFFIX,pornbest.org,自动选择
 HOST-SUFFIX,pornerbros.com,自动选择
 HOST-SUFFIX,pornhd.com,自动选择
 HOST-SUFFIX,pornhost.com,自动选择
-HOST-SUFFIX,pornhub.com,自动选择
 HOST-SUFFIX,pornhubdeutsch.net,自动选择
 HOST-SUFFIX,pornhubpremium.com,自动选择
 HOST-SUFFIX,pornmate.com,自动选择
@@ -6435,8 +6424,6 @@ HOST-SUFFIX,soup.io,自动选择
 HOST-SUFFIX,soupofmedia.com,自动选择
 HOST-SUFFIX,sourceforge.net,自动选择
 HOST-SUFFIX,sourcewadio.com,自动选择
-HOST-SUFFIX,south-plus.net,自动选择
-HOST-SUFFIX,south-plus.org,自动选择
 HOST-SUFFIX,southmongolia.org,自动选择
 HOST-SUFFIX,southnews.com.tw,自动选择
 HOST-SUFFIX,sowers.org.hk,自动选择
@@ -6601,7 +6588,6 @@ HOST-SUFFIX,szetowah.org.hk,自动选择
 HOST-SUFFIX,t-g.com,自动选择
 HOST-SUFFIX,t.orzdream.com,自动选择
 HOST-SUFFIX,t35.com,自动选择
-HOST-SUFFIX,t66y.com,自动选择
 HOST-SUFFIX,t91y.com,自动选择
 HOST-SUFFIX,taa-usa.org,自动选择
 HOST-SUFFIX,taaze.tw,自动选择
@@ -8057,34 +8043,36 @@ HOST-SUFFIX,picjs.xyz,自动选择
 
 # ===== 0anime.list =====
 # 我超二
-HOST-SUFFIX,mikanani.me,自动选择
-HOST-SUFFIX,dogemanga.com,自动选择
-HOST-SUFFIX,ani.rip,自动选择
-HOST-SUFFIX,bgm.tv,自动选择
-HOST-SUFFIX,manhuagui.com,自动选择
-HOST-SUFFIX,hamreus.com,自动选择
+HOST-SUFFIX,ani.rip,冻鳗
+HOST-SUFFIX,bgm.tv,冻鳗
+HOST-SUFFIX,dmhy.org,冻鳗
+HOST-SUFFIX,dogemanga.com,冻鳗
+HOST-SUFFIX,hamreus.com,冻鳗
+HOST-SUFFIX,manhuagui.com,冻鳗
+HOST-SUFFIX,mikanani.me,冻鳗
+HOST-SUFFIX,nyaa.eu,冻鳗
+HOST-SUFFIX,nyaa.si,冻鳗
 #https://yfamilys.com/rule/CopyManga.list
-HOST-SUFFIX,copy-manga.com,自动选择
-HOST-SUFFIX,mangafuna.xyz,自动选择
+HOST-SUFFIX,copy-manga.com,冻鳗
+HOST-SUFFIX,mangafuna.xyz,冻鳗
 #https://raw.githubusercontent.com/idenpa/rule-idenpa/main/Rule/shadowrocket/list/copymanga.list
-HOST-SUFFIX,2025copy.com,自动选择
-HOST-SUFFIX,2026copy.com,自动选择
-HOST-SUFFIX,copy20.com,自动选择
-HOST-SUFFIX,copy2000.online,自动选择
-HOST-SUFFIX,copy2000.site,自动选择
-HOST-SUFFIX,copy3000.com,自动选择
-HOST-SUFFIX,copy4000.com,自动选择
-HOST-SUFFIX,copy5000.com,自动选择
-HOST-SUFFIX,manga-copy.com,自动选择
-HOST-SUFFIX,mangacopy.com,自动选择
-HOST-SUFFIX,mangafunb.fun,自动选择
-HOST-SUFFIX,copymanga.com,自动选择
-HOST-SUFFIX,copymanga.tv,自动选择
-HOST-SUFFIX,copymanga.site,自动选择
-HOST-SUFFIX,copymanga.org,自动选择
+HOST-SUFFIX,2025copy.com,冻鳗
+HOST-SUFFIX,2026copy.com,冻鳗
+HOST-SUFFIX,copy20.com,冻鳗
+HOST-SUFFIX,copy2000.online,冻鳗
+HOST-SUFFIX,copy2000.site,冻鳗
+HOST-SUFFIX,copy3000.com,冻鳗
+HOST-SUFFIX,copy4000.com,冻鳗
+HOST-SUFFIX,copy5000.com,冻鳗
+HOST-SUFFIX,manga-copy.com,冻鳗
+HOST-SUFFIX,mangacopy.com,冻鳗
+HOST-SUFFIX,mangafunb.fun,冻鳗
+HOST-SUFFIX,copymanga.com,冻鳗
+HOST-SUFFIX,copymanga.tv,冻鳗
+HOST-SUFFIX,copymanga.site,冻鳗
+HOST-SUFFIX,copymanga.org,冻鳗
 
 # ===== 0ban.list =====
-# 禁连
 # Block iOS Update
 HOST-SUFFIX,mesu.apple.com,reject
 HOST-SUFFIX,gdmf.apple.com,reject
@@ -8107,47 +8095,58 @@ HOST-KEYWORD,-cn,direct
 
 # ===== 0mydomain.list =====
 # 我的地盘 - 独立文件避免 subconverter ruleset 覆盖策略
-HOST-SUFFIX,jkcn.cc.cd,direct
+HOST-SUFFIX,jkcn.cc.cd,我的地盘
 
 # ===== 0proxy.list =====
 # 走proxy
 HOST-SUFFIX,gamer520.com,自动选择
-HOST-SUFFIX,youxiaohou.com,自动选择
-HOST-KEYWORD,z-lib,自动选择
+HOST-SUFFIX,greasyfork.org,自动选择
 HOST-SUFFIX,guilded.gg,自动选择
+HOST-SUFFIX,youxiaohou.com,自动选择
 HOST-SUFFIX,yfamilys.com,自动选择
+HOST-KEYWORD,z-lib,自动选择
 # 梯子
-HOST-SUFFIX,xn--mes358a9urctx.com,自动选择
 HOST-SUFFIX,djjc.cfd,自动选择
-HOST-SUFFIX,一元中转.xyz,自动选择
-HOST-SUFFIX,uniss.me,自动选择
-HOST-KEYWORD,leiting,自动选择
+HOST-SUFFIX,eevpn.com,自动选择
 HOST-SUFFIX,koyso.com,自动选择
+HOST-KEYWORD,leiting,自动选择
+HOST-SUFFIX,uniss.me,自动选择
+HOST-SUFFIX,xn--mes358a9urctx.com,自动选择
+HOST-SUFFIX,一元中转.xyz,自动选择
 # SideStore 签名/Apple 开发者服务
-HOST-SUFFIX,gsa.apple.com,自动选择
-HOST-SUFFIX,developer.apple.com,自动选择
 HOST-SUFFIX,anisette-server.com,自动选择
+HOST-SUFFIX,developer.apple.com,自动选择
+HOST-SUFFIX,gsa.apple.com,自动选择
 
 # ===== 0sese.list =====
 # 涩涩
-HOST-SUFFIX,torkitty.com,自动选择
-HOST-KEYWORD,hacg,自动选择
-HOST-KEYWORD,missav,自动选择
-HOST-KEYWORD,jav,自动选择
-HOST-SUFFIX,wikawika.xyz,自动选择
-HOST-SUFFIX,tipatipa.xyz,自动选择
-HOST-SUFFIX,diwodiwo.xyz,自动选择
-HOST-SUFFIX,spring-plus.net,自动选择
-HOST-SUFFIX,huangguo1.com,自动选择
-HOST-SUFFIX,avocean1.cyou,自动选择
-HOST-SUFFIX,postimg.cc,自动选择
-HOST-SUFFIX,imgccc.com,自动选择
-HOST-SUFFIX,robothumb.com,自动选择
-HOST-SUFFIX,hotzcam.com,自动选择
-HOST-SUFFIX,bikaios.xyz,自动选择
-HOST-KEYWORD,jmdan,自动选择
-HOST-KEYWORD,jmapp,自动选择
-HOST-KEYWORD,jmapi,自动选择
+HOST-SUFFIX,91porn.com,瑟瑟发抖
+HOST-SUFFIX,avocean1.cyou,瑟瑟发抖
+HOST-SUFFIX,bikaios.xyz,瑟瑟发抖
+HOST-SUFFIX,cool18.com,瑟瑟发抖
+HOST-SUFFIX,diwodiwo.xyz,瑟瑟发抖
+HOST-KEYWORD,hacg,瑟瑟发抖
+HOST-SUFFIX,hotzcam.com,瑟瑟发抖
+HOST-SUFFIX,huangguo1.com,瑟瑟发抖
+HOST-SUFFIX,imgccc.com,瑟瑟发抖
+HOST-KEYWORD,jav,瑟瑟发抖
+HOST-KEYWORD,jmapp,瑟瑟发抖
+HOST-KEYWORD,jmdan,瑟瑟发抖
+HOST-KEYWORD,jmapi,瑟瑟发抖
+HOST-KEYWORD,missav,瑟瑟发抖
+HOST-SUFFIX,mypikpak.com,瑟瑟发抖
+HOST-SUFFIX,picacomic.com,瑟瑟发抖
+HOST-SUFFIX,picacomiccn.com,瑟瑟发抖
+HOST-SUFFIX,pornhub.com,瑟瑟发抖
+HOST-SUFFIX,postimg.cc,瑟瑟发抖
+HOST-SUFFIX,robothumb.com,瑟瑟发抖
+HOST-SUFFIX,south-plus.net,瑟瑟发抖
+HOST-SUFFIX,south-plus.org,瑟瑟发抖
+HOST-SUFFIX,spring-plus.net,瑟瑟发抖
+HOST-SUFFIX,t66y.com,瑟瑟发抖
+HOST-SUFFIX,tipatipa.xyz,瑟瑟发抖
+HOST-SUFFIX,torkitty.com,瑟瑟发抖
+HOST-SUFFIX,wikawika.xyz,瑟瑟发抖
 
 # ===== Bahamut.list =====
 #https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Bahamut.list
