@@ -20,7 +20,7 @@
     "ChatGPT": "OpenAI",
     "NetEaseMusic": "NetEaseMusic",
     "OpenAI": "OpenAI",
-    "Qidian": "direct"
+    "QiDian": "QiDian"
   },
   "default_policy": "自动选择",
   "final_policy": "direct",
