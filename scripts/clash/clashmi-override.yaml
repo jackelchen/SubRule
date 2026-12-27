@@ -1,0 +1,10 @@
+# ClashMi 订阅覆写模板 (最小版本)
+# 用途: 在 iPhone ClashMi 客户端导入 output/clash.ini 订阅时, 用本文件作为覆写配置
+# 核心作用: 让 TUN 网卡保留 10.7.0.1 本地回环反射, 配合 SideStore/LiveContainer 自签 App
+# 参考: https://github.com/tom-snow/Sidestore-ClashMi (profile_overwrite_min.yaml)
+#
+# 其他配置 (分流规则 / DNS / Sniffer / 代理组) 由订阅 output/clash.ini 和 ClashMi 默认值提供, 此处不重复
+tun:
+  enable: true
+  loopback-address:
+    - 10.7.0.1
